@@ -196,7 +196,7 @@ for the Form to be able to use validations.
     <div>
       <TextField {...$('email')} label="Email" />
       <TextField {...$('fullName')} label="FullName" />
-      <button onClick={this.save.bind(this)}>Register</button>
+      <button onClick={this.registerUser}>Register</button>
     </div>
   )}
 </Form>
